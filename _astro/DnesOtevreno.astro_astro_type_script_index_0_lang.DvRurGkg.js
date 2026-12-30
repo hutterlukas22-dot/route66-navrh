@@ -1,0 +1,1 @@
+import{a as e,r}from"./oteviraci-doba.DP-HcTYv.js";import{f as n}from"./datum.BfhphMz6.js";var t=r(e,n());document.querySelectorAll(`[data-dnes]`).forEach(e=>{e.textContent=t.text,e.dataset.otevreno=String(t.otevreno)});

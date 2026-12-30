@@ -1,0 +1,1 @@
+import{f as e,t}from"./datum.BfhphMz6.js";var{datum:n}=e();document.querySelectorAll(`[data-menu]`).forEach(e=>{let r=n>=e.dataset.od&&n<=e.dataset.do;e.dataset.plati=String(r),e.querySelectorAll(`[data-den-menu]`).forEach(e=>{let i=Number(e.dataset.denMenu)===(t(n)+6)%7;e.parentElement.classList.contains(`ano`)?e.hidden=!i:e.classList.toggle(`dnes`,r&&i)})});

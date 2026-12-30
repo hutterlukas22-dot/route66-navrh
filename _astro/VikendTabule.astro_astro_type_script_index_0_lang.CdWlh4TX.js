@@ -1,0 +1,1 @@
+import{f as e}from"./datum.BfhphMz6.js";var{datum:t}=e();document.querySelectorAll(`[data-tabule]`).forEach(e=>{let n=0;e.querySelectorAll(`[data-do]`).forEach(e=>{e.hidden=e.dataset.do<t||n>=6,e.hidden||n++}),e.dataset.prazdna=String(n===0)});
